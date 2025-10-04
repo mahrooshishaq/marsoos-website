@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marsoos Foundation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#donate">Donations</a></li>
+      <li><a href="#blog">Read Our Blogs</a></li>
+      <li><a href="#showBlogs">Join Our Cause</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id="home" class="section">
+      <div class="logo-center">
+        <img src="images/logo.png?v=3" alt="Marsoos Foundation Logo" class="foundation-logo">
+        
+      </div>
+      <h1>Welcome to MARSOOS Foundation</h1>
+      <p class="aim">Our aim is to provide accessible and high quality educational resources to students, especially those from underpreviledged backgrounds. By offering learning materials, academic support, and skill-building tools, MARSOOS strives to bridge the educational gap and empower the next generation to build a brighter future for themselves and their communities.</p>
+      
+      <div class="home-section">
+        <h2 class="section-heading">Our Passion and Commitment</h2>
+        <p class="section-text">We are passionate about education and committed to making a lasting impact in underserved communities. Our dedication drives us to continuously seek innovative ways to deliver quality education, provide mentorship, and create opportunities for young minds to flourish. Every initiative we undertake is fueled by our unwavering belief that education is the most powerful tool for breaking the cycle of poverty and building stronger communities.</p>
+      </div>
+      <div class="home-section">
+        <h2 class="section-heading">Our Inspirations</h2>
+        <div class="inspiration-content">
+          <div class="inspiration-columns">
+            <div class="inspiration-person">
+              <img src="images/malala.png?v=3" alt="Malala Yousafzai" class="inspiration-photo">
+              <h4 class="inspiration-name">Malala Yousafzai</h4>
+              <p class="section-text">The youngest Nobel Prize laureate, whose courage and determination to fight for girls' education has shown the world that education is a fundamental right. Her story reminds us that every child, regardless of their circumstances, deserves access to quality education.</p>
+            </div>
+            <div class="inspiration-person">
+              <img src="images/hania.png?v=3" alt="Hania Imran" class="inspiration-photo">
+              <h4 class="inspiration-name">Hania Imran</h4>
+              <p class="section-text">Her dedication to educational excellence and community empowerment continues to inspire us to reach greater heights in our mission to provide accessible education to all.</p>
+            </div>
+          </div>
+          <div class="inspiration-quote">
+            <p class="section-text">Like our inspirations, we believe that one book, one pen, one child, and one teacher can change the world.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="donate" class="section">
+      <div class="work-gallery">
+        <h3>Impact of Your Donations</h3>
+        <p>See how your contributions have made a difference in the lives of students:</p>
+        <div class="gallery-container">
+          <div class="gallery-item">
+            <div class="image-placeholder">
+              <img src="images/three.png?v=3" alt="Educational Materials Distribution" class="gallery-image">
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="image-placeholder">
+<img src="images/two.png?v=3" alt="Educational Materials Distribution" class="gallery-image">
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="image-placeholder">
+              <img src="images/IMG_4640.PNG?v=3" alt="Student Success" class="gallery-image">
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="image-placeholder">
+              <img src="images/whatsapp.jpg?v=3" alt="Educational Materials Distribution" class="gallery-image">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="qr-section">
+        <h2>Support Our Cause</h2>
+        <p>Scan the QR code below to donate and help us make a difference!</p>
+        <img src="images/qrcode.jpg?v=3" alt="Donate QR Code" class="qr-code">
+      </div>
+    </section>
+    <section id="blog" class="section">
+      <h2>Read Our Blogs</h2>
+      <div class="blogs-container">
+        <div class="blog-card" onclick="openBlogModal('hope')">
+          <div class="blog-header">
+            <h3>Hope</h3>
+            <div class="blog-meta">
+              <p class="blog-date">July 15, 2025</p>
+              <p class="blog-author">By Manal Sardar</p>
+            </div>
+          </div>
+          <div class="blog-preview">
+            <p>Hope is the heart beat that won’t fade and is known to keep a man alive...</p>
+          </div>
+        </div>
+        <div class="blog-card" onclick="openBlogModal('sustainability')">
+          <div class="blog-header">
+            <h3>Sustainability</h3>
+            <div class="blog-meta">
+              <p class="blog-date">August 12, 2025</p>
+              <p class="blog-author">By Abdul Wadood</p>
+            </div>
+          </div>
+          <div class="blog-preview">
+            <p>Most people believe we live in a bleak world and the grind of megacorporations...</p>
+          </div>
+        </div>
+        <div class="blog-card" onclick="openBlogModal('help')">
+          <div class="blog-header">
+            <h3>Help</h3>
+            <div class="blog-meta">
+              <p class="blog-date">September 8, 2025</p>
+              <p class="blog-author">By Ifrah Akmal</p>
+            </div>
+          </div>
+          <div class="blog-preview">
+            <p>Help isn’t just about completing a checklist or simply volunteering to show up, instead, it is a much deeper...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="showBlogs" class="section">
+      <h2>Join Our Cause</h2>
+      <div class="join-container">
+        <p class="contact-text">Send your CVs at <a href="mailto:marsoosfoundation@gmail.com" class="email-link">marsoosfoundation@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Blog Modal -->
+  <div id="blogModal" class="modal" onclick="closeBlogModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <span class="close-button" onclick="closeBlogModal()">&times;</span>
+      <div class="modal-header">
+        <h2 id="modalTitle"></h2>
+        <div class="modal-meta">
+          <p id="modalDate"></p>
+          <p id="modalAuthor"></p>
+        </div>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Blog content will be inserted here -->
+      </div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
